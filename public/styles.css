@@ -1,0 +1,365 @@
+@supports (-webkit-touch-callout: none) {
+  /* CSS specific to iOS devices */
+  .numbering-class-one {
+    margin-left: 20px !important;
+  }
+
+  .numbering-class-two {
+    margin-left: 18px !important;
+  }
+
+  .margin-ios {
+    margin-top: 2px !important;
+  }
+}
+
+.scrollable {
+  flex: 1;
+  overflow: hidden;
+  gap: 0.5rem;
+  position: sticky;
+  top: 75px;
+  height: max-content;
+  max-height: fit-content;
+}
+
+button,
+#toggleCompleted,
+#showAllCompleted {
+  -webkit-user-select: none;
+  -moz-user-select: -moz-none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.underline {
+  text-decoration-thickness: 5%;
+}
+
+.flow-reverse {
+  flex-flow: row-reverse;
+}
+.empty {
+  -webkit-animation: animate-progressBar 7s ease-in-out infinite;
+  animation: animate-progressBar 7s ease-in-out infinite;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+}
+
+.wrapper-progressBars {
+  margin-top: 5px;
+}
+.progress {
+  border-radius: 10px;
+  background-color: #e5e5e5 !important;
+  height: 16px;
+}
+.progress-bar-striped {
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.15) 25%,
+    transparent 25%,
+    transparent 50%,
+    rgba(255, 255, 255, 0.15) 50%,
+    rgba(255, 255, 255, 0.15) 75%,
+    transparent 75%,
+    transparent
+  );
+  background-size: 1rem 1rem;
+}
+@keyframes progress-bar-stripes {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 1rem 0;
+  }
+}
+
+@keyframes animate-progressBar {
+  0% {
+    width: 0%;
+  }
+  10% {
+    width: 10%;
+  }
+  20% {
+    width: 0%;
+  }
+}
+@-webkit-keyframes animate-progressBar {
+  0% {
+    width: 0%;
+  }
+  10% {
+    width: 10%;
+  }
+  20% {
+    width: 0%;
+  }
+}
+
+.progress-bar-animated {
+  animation: 1s linear infinite progress-bar-stripes;
+}
+.progress-bar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+  white-space: nowrap;
+  transition: width 0.6s ease;
+  height: 16px;
+  border-radius: 10px;
+}
+
+.break-words {
+  word-break: break-word;
+}
+
+.custom-radio {
+  margin-top: 1px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-clip: content-box;
+  border: 1px solid #afafaf;
+  /* Green border color */
+  border-radius: 50%;
+  background-color: white;
+  position: relative;
+  outline: none;
+  cursor: pointer;
+}
+
+.custom-radio:hover {
+  border: 1px solid #8f8f8f;
+}
+
+.custom-radio:checked {
+  background-color: #76cc11;
+  border: 0px;
+}
+
+.custom-radio:checked::before {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* FOOTER */
+
+.bg-dark {
+  background-color: #262626 !important;
+}
+
+footer {
+  padding-left: 20px;
+  padding-right: 20px;
+  text-align: center;
+  color: #fff;
+  font-size: 0.875rem;
+}
+footer.hide {
+  display: none;
+}
+footer img {
+  height: 40px;
+  width: 200.8px;
+  font-size: 1rem;
+}
+footer h3 {
+  margin-bottom: 18px;
+  color: #fff;
+}
+
+footer a {
+  color: #fff !important;
+  font-size: 1rem;
+}
+
+footer .socials a {
+  margin: 0 16px;
+  font-size: 1.5rem;
+  text-decoration: none !important;
+}
+
+footer .footer-wrapper {
+  max-width: 677px;
+  margin: 0 auto;
+}
+
+footer .comp-desc a {
+  color: #8c8c8c !important;
+  font-size: 0.75rem;
+  text-decoration: underline;
+}
+
+footer .comp-desc {
+  font-size: 0.75rem;
+  line-height: 1.75;
+}
+
+footer p {
+  color: #8c8c8c;
+}
+
+footer .select-wrapper p {
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 7px;
+  line-height: 1.5;
+}
+
+footer .select-wrapper {
+  margin-bottom: 37px;
+}
+
+@media screen and (max-width: 768px) {
+  .scrollable {
+    position: static;
+    height: fit-content;
+    max-height: fit-content;
+  }
+}
+
+.grid-stats {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  margin-right: -30px;
+}
+
+.grid-stats>div {
+  margin-right: 30px;
+  margin-bottom: 30px;
+  min-width: 0;
+}
+
+canvas {
+  max-width: 100% !important;
+  max-height: 95px !important;
+}
+
+/* Daterangepicker width and ranges styling like shop_analytics */
+.daterangepicker {
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  margin-top: 0 !important;
+  border: 1px solid #B8B8B8 !important;
+  transform: translateY(5px) !important;
+  min-width: 215px !important;
+  font-size: 1rem !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  z-index: 200 !important;
+}
+.daterangepicker .ranges { width: 100% !important; }
+.daterangepicker .ranges ul { width: 100% !important; margin: 0 !important; }
+.daterangepicker.show-calendar .ranges { width: auto !important; }
+.daterangepicker .ranges li { font-size: 0.875rem !important; color: black !important; padding: 0.7rem 1rem !important; }
+.daterangepicker .ranges li.active { background-color: #f0f0f0 !important; color: black !important; }
+.daterangepicker .ranges li:hover { background-color: #ebebeb !important; color: black !important; }
+.daterangepicker.show-ranges.ltr .drp-calendar.left { border: none !important; }
+.daterangepicker::after { display: none !important; opacity: 0 !important; content: none !important; }
+.daterangepicker::before { display: none !important; }
+.daterangepicker .drp-selected { display: none; }
+
+/* Custom numeric input styling for daterangepicker */
+.daterange-custom-input input {
+  width: 35px;
+  font-size: 14px;
+  border: 1px solid #B8B8B8;
+  outline: none;
+  border-radius: 4px;
+  box-shadow: none;
+  text-align: center;
+}
+.daterange-custom-input input:focus {
+  border-color: rgb(118 204 17) !important;
+  box-shadow: 0 0 0 0.1rem rgb(118 204 17 / 25%) !important;
+}
+.daterange-custom-input>div input:last-child {
+  width: 50px;
+}
+.daterange-custom-input span {
+  margin-left: 3px;
+  margin-right: 3px;
+}
+.daterange-custom-input>span {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.daterange-custom-input {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-left: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.daterange-custom-input > div {
+  display: flex;
+  align-items: center;
+}
+
+/* Calendar selection colors: use app green theme */
+.daterangepicker td.in-range,
+.daterangepicker td.in-range:hover {
+  background-color: rgb(223 251 223) !important; /* light-green */
+  color: #000 !important;
+  
+}
+.daterangepicker td.active,
+.daterangepicker td.active:hover {
+  background-color: rgb(118 204 17) !important; /* primary-green */
+  color: #fff !important;
+}
+
+/* Buttons */
+.daterangepicker .applyBtn {
+  background-color: rgb(118 204 17); /* primary-green */
+  border-color: rgb(118 204 17);
+  color: #fff;
+}
+.daterangepicker .applyBtn:hover,
+.daterangepicker .applyBtn:active,
+.daterangepicker .applyBtn:focus {
+  filter: brightness(95%);
+  background-color: rgb(118 204 17);
+  border-color: rgb(118 204 17);
+}
+.daterangepicker .applyBtn:active:focus {
+  background-color: rgb(118 204 17) !important;
+  border-color: rgb(118 204 17) !important;
+  box-shadow: 0 0 0 0.2rem rgb(118 204 17 / 35%) !important;
+}
+.daterangepicker .applyBtn[disabled] {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+.daterangepicker .applyBtn:hover,
+.daterangepicker .applyBtn:active,
+.daterangepicker .applyBtn:focus { filter: brightness(95%); background-color: rgb(118 204 17); border-color: rgb(118 204 17); }
+.daterangepicker .applyBtn:active:focus {
+  background-color: rgb(118 204 17) !important;
+  border-color: rgb(118 204 17) !important;
+  box-shadow: 0 0 0 0.2rem rgb(118 204 17 / 35%) !important;
+}

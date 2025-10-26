@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <meta name="description" content="A brief description of the page">
+    <meta name="author" content="Your Name">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <title>Earnings</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.2/css/all.css">
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.2/css/sharp-thin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/dist/tippy.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" />
+    <style type="text/css">/* Chart.js */
+@keyframes chartjs-render-animation{from{opacity:.99}to{opacity:1}}.chartjs-render-monitor{animation:chartjs-render-animation 1ms}.chartjs-size-monitor,.chartjs-size-monitor-expand,.chartjs-size-monitor-shrink{position:absolute;direction:ltr;left:0;top:0;right:0;bottom:0;overflow:hidden;pointer-events:none;visibility:hidden;z-index:-1}.chartjs-size-monitor-expand>div{position:absolute;width:1000000px;height:1000000px;left:0;top:0}.chartjs-size-monitor-shrink>div{position:absolute;width:200%;height:200%;left:0;top:0}</style>
+</head>
+
+<body class="font-sans">
+    <header>
+        <nav class="bg-white pb-1">
+            <div class="px-1 sm:px-6 lg:pl-4 lg:pr-[12px] shadow-custom-light">
+                <div class="relative flex h-[55px] items-center justify-between">
+                    <div class="flex flex-1 items-center sm:justify-start">
+                        <div class="flex flex-shrink-0 items-center">
+                            <img class="h-[39px] w-auto" src="sociabuzz.webp" alt="Sociabuzz">
+                        </div>
+                    </div>
+                    <div
+                        class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+                        <button class="flex items-center px-2 py-2 mr-2 rounded-full">
+                            <i class="far fa-envelope"></i>
+                        </button>
+                        <button class="flex items-center px-2 py-2 mr-2 rounded-full">
+                            <i class="far fa-bell"></i>
+                        </button>
+                        <div class="relative px-2 py-2">
+                            <button id="menuButton" class="flex items-center">
+                                <i class="fas fa-bars mr-[8px]"></i>
+                                <span class="text-base">Menu</span>
+                            </button>
+                            <div id="menuDropdown"
+                                class="hidden absolute right-0 mt-2 w-52 bg-white border border-gray rounded-[15px] z-50">
+                                <a href="#" class="block px-4 py-2 pt-3 rounded-t-[15px] hover:bg-light-gray">
+                                    <i class="fa-solid fa-newspaper fa-fw mr-3"></i>Contents
+                                </a>
+                                <a href="#" class="block px-4 py-2 hover:bg-light-gray">
+                                    <i class="fa-solid fa-repeat fa-fw mr-3"></i>Subscriptions
+                                </a>
+                                <a href="#" class="block px-4 py-2 hover:bg-light-gray">
+                                    <i class="fa-solid fa-box fa-fw mr-3"></i>Purchases
+                                </a>
+                                <a href="#" class="block px-4 py-2 hover:bg-light-gray">
+                                    <i class="fa-solid fa-handshake fa-fw mr-3"></i>Talents & Services
+                                </a>
+                                <a href="#" class="block px-4 py-2 hover:bg-light-gray">
+                                    <i class="fa-solid fa-wallet fa-fw mr-3"></i>Transactions
+                                </a>
+                                <a href="#" class="block px-4 py-2 hover:bg-light-gray">
+                                    <i class="fa-solid fa-users fa-fw mr-3"></i>Creators
+                                </a>
+                                <a href="#" class="block px-4 py-2 hover:bg-light-gray">
+                                    <i class="fa-solid fa-circle-user fa-fw mr-3"></i>Account
+                                </a>
+                                <a href="#" class="block px-4 py-2 hover:bg-light-gray">
+                                    <i class="fa-solid fa-right-to-bracket fa-fw mr-3"></i>Sign in
+                                </a>
+                                <a href="#" class="block px-4 py-2 pb-3 rounded-b-[15px] hover:bg-light-gray">
+                                    <i class="fa-solid fa-right-from-bracket fa-fw mr-3"></i>Log out
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex flex-col items-center pb-8 sm:pb-12">
+        <div class="w-full max-w-[720px] py-0">
+            <!-- First row: Navigation buttons -->
+            <div class="mt-7.5 flex flex-wrap justify-center gap-2.5">
+                <button
+                    class="leading-[140%] min-h-[42px] bg-primary-green hover:bg-light-green-2 text-white font-extrabold py-2 px-4 rounded-full break-words">
+                    Earnings
+                </button>
+                <button
+                    class="leading-[140%] min-h-[42px] bg-white hover:bg-primary-green text-primary-green hover:text-white border border-primary-green font-extrabold py-2 px-4 rounded-full break-words">
+                    Transactions
+                </button>
+                <button
+                    class="leading-[140%] min-h-[42px] bg-white hover:bg-primary-green text-primary-green hover:text-white border border-primary-green font-extrabold py-2 px-4 rounded-full break-words">
+                    In Process
+                </button>
+                <button
+                    class="leading-[140%] min-h-[42px] bg-white hover:bg-primary-green text-primary-green hover:text-white border border-primary-green font-extrabold py-2 px-4 rounded-full break-words">
+                    Withdrawals
+                </button>
+            </div>
+            <div class="mt-2.5 flex flex-wrap justify-center gap-2.5">
+                <button
+                    class="leading-[140%] min-h-[42px] bg-white hover:bg-primary-green text-primary-green hover:text-white border border-primary-green font-extrabold py-2 px-4 rounded-full break-words">
+                    Lorem Ipsum
+                </button>
+                <button
+                    class="leading-[140%] min-h-[42px] bg-white hover:bg-primary-green text-primary-green hover:text-white border border-primary-green font-extrabold py-2 px-4 rounded-full break-words">
+                    Lorem Ipsum Dolor Sit Amet
+                </button>
+                <button
+                    class="leading-[140%] min-h-[42px] bg-white hover:bg-primary-green text-primary-green hover:text-white border border-primary-green font-extrabold py-2 px-4 rounded-full break-words">
+                    Lorem Ipsum
+                </button>
+            </div>
+
+            <!-- Warning content section -->
+            <div class="mt-7.5 bg-light-gray rounded-lg p-4 px-6 mx-auto border border-gray">
+                <div class="flex flex-col items-center gap-2">
+                    <div class="flex-shrink-0 mt-0.5">
+                        <img src="./assets/warning.svg" alt="Warning" class="w-4.5 h-4.5">
+                    </div>
+                    <div class="text-sm text-gray-600 text-center leading-[140%]">
+                        <strong>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</strong> Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in <span class="text-blue hover:text-darker-blue break-words underline cursor-pointer">reprehenderit in voluptate velit.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8" x-data="accordionData">
+                <div class="bg-white border border-gray rounded-[10px] w-full accordion" id="overlay">
+                    <div @click="toggleAccordion('overlay')"
+                        class="flex items-center justify-between cursor-pointer px-5 py-4 select-none">
+                        <h2 class="title-name text-lg font-bold">Stripe & PayPay Account</h2>
+                        <i x-show="openAccordion !== 'overlay'" class="fas fa-angle-down text-gray text-xl"></i>
+                        <i x-show="openAccordion === 'overlay'" class="fas fa-angle-up text-gray text-xl"></i>
+                    </div>
+
+                    <div x-show="openAccordion === 'overlay'" class="p-5 pt-2">
+                        <!-- Stripe Section -->
+                        <div class="mb-8 mt-2">
+                            <div class="flex items-center mb-4">
+                                <img src="./assets/stripe.svg" alt="Stripe" class="h-6 mr-3">
+                            </div>
+                            <p class="text-sm text-gray-700 mb-4">
+                                By connecting your <strong>Stripe</strong> account, all transactions from your supporters/buyers, using credit cards and several other payment methods, will go directly to your Stripe account. 
+                                <span class="text-blue hover:text-darker-blue break-words underline cursor-pointer">Learn more here.</span>
+                            </p>
+                            <button class="leading-[140%] max-h-[36px] bg-primary-green hover:bg-light-green-2 text-white font-extrabold py-2 px-4 rounded-full break-words flex items-center justify-center">
+                                Connect your Stripe account
+                            </button>
+                        </div>
+
+                        <!-- PayPal Section -->
+                        <div>
+                            <div class="flex items-center mb-4">
+                                <img src="./assets/paypal.svg" alt="PayPal" class="h-6 mr-3">
+                            </div>
+                            <p class="text-sm text-gray-700 mb-4">
+                                By connecting your <strong>PayPal</strong> account, all transactions from your supporters/buyers, using PayPal and several other payment methods, will go directly to your PayPal account. 
+                                <span class="text-blue hover:text-darker-blue break-words underline cursor-pointer">Learn more here.</span>
+                            </p>
+                            <div class="flex items-center gap-3 mb-3">
+                                <span class="leading-[140%] max-h-[36px] bg-white text-primary-green border border-primary-green font-extrabold py-2 px-4 rounded-full break-words flex items-center justify-center">
+                                    Connected
+                                </span>
+                            </div>
+                            <p class="text-sm text-gray-700">
+                                PayPal account: <strong>johndoe@mail.com</strong>
+                            </p>
+                            <a href="#" class="text-sm text-blue hover:text-darker-blue break-words underline">
+                                Disconnect account
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Withdrawable Balance Section -->
+                <div class="mt-8 bg-white border border-gray rounded-[10px] p-6 px-5">
+                    <!-- Balance Header -->
+                    <div class="mb-2">
+                        <h3 class="text-primary-green font-bold text-base">Withdrawable balance</h3>
+                        <div class="flex items-center gap-2">
+                            <span class="text-3xl  text-gray-900">SGD<span class="font-bold">17,293.18</span></span>
+                            <i class="fa-regular fa-eye-slash" aria-hidden="true"></i>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-gray rounded-[10px] w-full accordion" id="overlay">
+                        <div @click="toggleAccordion('withdraw')"
+                            class="flex items-center justify-between cursor-pointer px-5 py-4 select-none">
+                            <h2 class="title-name text-lg font-bold">Withdraw balance to</h2>
+                            <i x-show="openAccordion !== 'overlay'" class="fas fa-angle-down text-gray text-xl"></i>
+                            <i x-show="openAccordion === 'overlay'" class="fas fa-angle-up text-gray text-xl"></i>
+                        </div>
+
+                        <div x-show="openAccordion === 'withdraw'" class="p-5 pt-2">
+                            <!-- BANK Option -->
+                            <div class="flex items-start gap-3">
+                                <input type="radio" name="withdrawal_method" id="bank" value="bank" class="form-radio h-[22px] w-[22px] custom-radio">
+                                <div class="flex-1 mb-2">
+                                    <div class="flex items-center gap-1 text-base">
+                                        <label for="bank" class="font-bold cursor-pointer">BANK</label>
+                                        <span class="text-blue hover:text-darker-blue break-words underline cursor-pointer">Edit</span>
+                                    </div>
+                                    <p class="text-xs text-light-gray-4">Fee: IDR2400 / IDR3500</p>
+                                    <p class="text-sm">BCA | 1928376122387G | BUDI SANTOSO</p>
+                                </div>
+                            </div>
+
+                            <!-- GOPAY Option -->
+                            <div class="flex items-start gap-3">
+                                <input type="radio" name="withdrawal_method" id="gopay" value="gopay" class="form-radio h-[22px] w-[22px] custom-radio">
+                                <div class="flex-1 mb-2">
+                                    <div class="flex items-center gap-1 text-base">
+                                        <label for="gopay" class="font-bold cursor-pointer">GOPAY</label>
+                                        <span class="text-blue hover:text-darker-blue break-words underline cursor-pointer">Edit</span>
+                                    </div>
+                                    <p class="text-xs text-light-gray-4">Fee: IDR100</p>
+                                    <p class="text-sm">081829378191 | BUDI SANTOSO</p>
+                                </div>
+                            </div>
+
+                            <!-- PAYPAL Option -->
+                            <div class="flex items-start gap-3">
+                               <input type="radio" name="withdrawal_method" id="paypal" value="paypal" class="form-radio h-[22px] w-[22px] custom-radio">
+                                <div class="flex-1 mb-2">
+                                    <div class="flex items-center gap-1 text-base">
+                                        <label for="bank" class="font-bold cursor-pointer">PAYPAL</label>
+                                        <span class="text-blue hover:text-darker-blue break-words underline cursor-pointer">Edit</span>
+                                    </div>
+                                    <p class="text-xs text-light-gray-4">Fee: According to PayPal fees</p>
+                                    <p class="text-sm">BUDISANTOSO@MAIL.COM</p>
+                                </div>
+                            </div>
+
+                            <!-- WISE Option -->
+                            <div class="flex items-start gap-3">
+                                <input type="radio" name="withdrawal_method" id="wise" value="wise" class="form-radio h-[22px] w-[22px] custom-radio">
+                                <div class="flex-1 mb-2">
+                                    <div class="flex items-center gap-1 text-base">
+                                        <label for="bank" class="font-bold cursor-pointer">WISE</label>
+                                        <span class="text-blue hover:text-darker-blue break-words underline cursor-pointer">Edit</span>
+                                    </div>
+                                    <p class="text-xs text-light-gray-4">Fee: According to Wise fees</p>
+                                    <p class="text-sm">Click "Edit" to fill in the data</p>
+                                </div>
+                            </div>
+                            <!-- Continue Button -->
+                            <button class="w-full max-h-[47px] bg-primary-green hover:bg-light-green-2 text-white font-bold py-3 px-4 rounded-full text-center mb-2 transition-colors mt-5 flex items-center justify-center">
+                                Click to continue
+                            </button>
+
+                            <!-- Minimum Withdrawal Notice -->
+                            <p class="text-center text-sm text-red">
+                                Minimum IDR25,000 to make a withdrawal
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8 bg-white border border-gray rounded-[10px] p-6 px-5" x-data="{ open: true }">
+                    <div class="mb-2">
+                        <h3 class="text-primary-green font-bold text-base">In process & cannot be withdrawn yet</h3>
+                        <div class="flex items-center gap-2">
+                            <span class="text-3xl text-gray-900">SGD<span class="font-bold">17,293.18</span></span>
+                            <i class="fa-regular fa-eye-slash" aria-hidden="true"></i>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center my-3">
+                        <button class="leading-[140%] max-h-[36px] bg-light-green text-primary-green border border-primary-green font-extrabold py-2 px-4 rounded-full break-words text-sm flex items-center justify-center">
+                            See details
+                        </button>
+                    </div>
+                    <div x-data="{ open: true }">
+                        <button @click="open = !open" class="text-sm font-bold flex items-center gap-1 select-none">
+                            Explanation
+                            <span x-show="open"><i class="fas fa-angle-up text-base"></i></span>
+                            <span x-show="!open"><i class="fas fa-angle-down text-base"></i></span>
+                        </button>
+                        <div x-show="open" class="mt-2 text-sm text-gray-700 leading-relaxed">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. <strong>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, <a href="#" class="text-blue hover:text-darker-blue break-words underline">sunt in culpa qui officia deserunt mollit anim id est laborum.</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transactions history link -->
+            <div class="mt-8">
+                <a href="#" class="block bg-white border border-gray hover:bg-gray rounded-[10px] px-5 py-4">
+                    <div class="flex items-center justify-between">
+                        <span class="font-bold">Transactions history</span>
+                        <i class="fas fa-arrow-right text-gray"></i>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Date range selector (Daterangepicker) -->
+            <div id="dateparent" class="mt-8 relative">
+                <button id="reportrange" class="w-full bg-white border border-gray rounded-full px-5 py-3 text-left">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-light-gray-4">Date range: <span id="reportrange-label">All time</span></span>
+                        <i class="fas fa-angle-down text-gray"></i>
+                    </div>
+                </button>
+            </div>
+
+            <div class="grid-stats mt-8">
+                <div class="block bg-white border border-gray rounded-[10px] px-5 p-4">
+                    <div class="flex items-center justify-between group relative">
+                        <h3 class="text-base font-bold elipsis">Earnings</h3>
+                        <button class="info-icon" data-tippy-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."><i class="fa-solid fa-circle-info text-gray-8"></i></button>
+                    </div>
+                    <div><div class="chartjs-size-monitor"><div class="chartjs-size-monitor-expand"><div class=""></div></div><div class="chartjs-size-monitor-shrink"><div class=""></div></div></div>
+                        <!-- canvas -->
+                        <canvas id="salesChart" style="display: block; width: 333px; height: 95px;" width="333" height="95" class="chartjs-render-monitor"></canvas>
+                    </div>
+                    <div class="text-2xl font-bold mt-[-10px]">MYR58,972,294,029.05
+                    </div>
+                </div>
+                <div class="block bg-white border border-gray rounded-[10px] px-5 p-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-base font-bold elipsis">Transactions</h3>
+                        <button class="info-icon" data-tippy-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."><i class="fa-solid fa-circle-info text-gray-8"></i></button>
+                    </div>
+                    <div><div class="chartjs-size-monitor"><div class="chartjs-size-monitor-expand"><div class=""></div></div><div class="chartjs-size-monitor-shrink"><div class=""></div></div></div>
+                        <!-- canvas -->
+                        <canvas id="transactionsChart" style="display: block; width: 333px; height: 95px;" width="333" height="95" class="chartjs-render-monitor"></canvas>
+                    </div>
+                    <div class="text-2xl font-bold mt-[-10px]">154,294</div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-dark text-center py-12">
+        <div class="footer-wrapper">
+            <img
+                src="./sociabuzz-logo-white.webp"
+                class="mb-6 mx-auto d-block"
+                alt="footer image"
+            />
+            <p class="mb-2">
+                <a href="mailto:support@sociabuzz.com" class="hover:underline">Contact Us</a>
+            </p>
+            <p class="mb-2">
+                <a href="https://sociabuzz.freshdesk.com" class="hover:underline" target="_blank"
+                    >Guide & FAQ</a
+                >
+            </p>
+            <p class="d-block mb-2">
+                <a href="https://sociabuzz.com/info/terms" class="hover:underline" target="_blank">
+                    Terms Of Use
+                </a>
+            </p>
+            <p class="d-block mb-2">
+                <a
+                    href="https://sociabuzz.com/info/privacy" class="hover:underline"
+                    target="_blank"
+                >
+                    Privacy Policy
+                </a>
+            </p>
+            <p class="d-block mb-2">
+                <a href="https://sociabuzz.com/i/policies" class="hover:underline" target="_blank">
+                    Other Policies
+                </a>
+            </p>
+            <p class="d-block mb-6">
+                <a href="https://sociabuzz.com/blog/en/" class="hover:underline" target="_blank">
+                    Blog
+                </a>
+            </p>
+            <div class="socials mb-6">
+                <a href="https://www.instagram.com/sociabuzz/" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.youtube.com/user/sociabuzz" target="_blank">
+                    <i class="fa-brands fa-youtube"></i>
+                </a href="">
+            </div>
+            
+            <div class="comp-desc mb-4 mt-[-1.5px]">
+                <p class="font-bold mb-[-1.5px]">
+                    SociaBuzz &copy; All Rights Reserved
+                </p>
+                <p class="comp-desc">
+                    Company: PT Komunika Lintas Maya | Address: Epiwalk 5th Floor 540A, Jl. HR. Rasuna Said, Jakarta, Indonesia 12940 | Business Registration Number: 9120008622154 | Electronic System Registration Number: 000781.01/DJAI.PSE/06/2021
+                    <br>
+                    &
+                    <br>
+                    Company: SociaBuzz Pte. Ltd. | Address: 68 Circular Road #02-01 Singapore 049422 | Unique Entity Number (UEN): 202332283K
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.4.2/cdn.min.js" defer></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"
+        integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.bundle.min.js"
+        integrity="sha512-SuxO9djzjML6b9w9/I07IWnLnQhgyYVSpHZx0JV97kGBfTIsUYlWflyuW4ypnvhBrslz1yJ3R+S14fdCWmSmSA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/@popperjs/core@2"></script>
+    <script src="https://unpkg.com/tippy.js@6"></script>
+    <script src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
